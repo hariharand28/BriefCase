@@ -5,7 +5,6 @@
 
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Gemini](https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
@@ -48,7 +47,7 @@ project clarification.
 
 ## Our Solution
 
-BriefCase uses Google Gemini AI to analyze client requests 
+BriefCase uses External AI AI to analyze client requests 
 and convert them into structured project information.
 
 The platform enables users to review AI-generated insights, 
@@ -101,7 +100,7 @@ over the final decisions.
 ## How It Works
 
 1. Enter or paste a client request.
-2. Analyze the request using Gemini AI.
+2. Analyze the request using External AI AI.
 3. Review extracted requirements and ambiguities.
 4. Compare possible interpretations.
 5. Review clarification questions.
@@ -115,7 +114,7 @@ flowchart TD
     A[Client Request] --> B[Next.js Workspace]
     B --> C[Server-side Review API]
     C --> D{AI Available?}
-    D -->|Yes| E[Google Gemini AI]
+    D -->|Yes| E[External AI AI]
     D -->|No| F[Rule-Based Analysis]
     E --> G[Structured Analysis]
     F --> G
@@ -134,7 +133,7 @@ flowchart TD
 |---|---|
 | Next.js | Full-stack application framework |
 | TypeScript | Type-safe application development |
-| Google Gemini API | Intelligent requirement analysis |
+| External AI API | Intelligent requirement analysis |
 | Supabase | Authentication and database |
 | PostgreSQL | Cloud project storage |
 | Google OAuth | User authentication |
@@ -149,7 +148,7 @@ flowchart TD
 - Node.js 24
 - npm
 - Git
-- Gemini API key (optional for rule-based mode)
+- External AI API key (optional for rule-based mode)
 - Supabase project (optional for guest mode)
 
 ### 1. Clone the Repository
@@ -171,8 +170,8 @@ Create a `.env.local` file using `.env.example`
 as a reference.
 
 ```env
-GEMINI_API_KEY=your_gemini_api_key
-GEMINI_MODEL=your_gemini_model
+External AI_API_KEY=your_External AI_api_key
+External AI_MODEL=your_External AI_model
 NEXT_PUBLIC_SUPABASE_URL=your_supabase_url
 NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY=your_supabase_key
 ```
@@ -208,7 +207,7 @@ To deploy your own instance:
 
 ## Security and Privacy
 
-- Server-side Gemini API key management.
+- Server-side External AI API key management.
 - Environment variables for sensitive credentials.
 - Supabase Row Level Security for project data.
 - Owner-only access to authenticated project history.
